@@ -1,0 +1,342 @@
+{
+  "companyId": "da83d3b5-a4f8-491c-a3d3-12ab1ff2e2a9",
+  "steps": [
+    {
+      "title": "Contract Details",
+      "stepId": "ed18c40e-84fb-3baa-9182-3c18090d5fa0",
+      "slug": "contract-details",
+      "components": [
+        {
+          "componentType": "single_value_component",
+          "id": "d5deff3f-7772-328f-b79c-0eb7d0c51a85",
+          "uniqueIdentifier": "candidate-first-name",
+          "label": "Talent's first name(s)",
+          "type": "text",
+          "value": "test1108"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "e64f0cca-edaa-3fdf-9490-c90f09f44e64",
+          "uniqueIdentifier": "candidate-last-name",
+          "label": "Talent's last name(s)",
+          "type": "text",
+          "value": "joe"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "6c20042a-4bfd-312b-b00d-f25fcc2d69de",
+          "uniqueIdentifier": "talent-is-local",
+          "label": "The talent is eligible to work in that country",
+          "type": "text",
+          "value": "Yes"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "769be8cd-0214-32b3-9f7f-ee8719f2abe2",
+          "uniqueIdentifier": "talent-is-senior",
+          "label": "Is the talent an executive?",
+          "type": "text",
+          "value": "Yes"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "a55bffc6-7f57-3036-bcdd-f49158941f71",
+          "uniqueIdentifier": "job-title",
+          "label": "Job title",
+          "type": "text",
+          "value": "test"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "d3f07c10-4e02-3ab7-8b9d-fa4dec585b3d",
+          "uniqueIdentifier": "job-description",
+          "label": "Job description",
+          "type": "multiLineText",
+          "value": "test"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "0f9d5320-f71d-3458-ac58-093c65081831",
+          "uniqueIdentifier": "employment-type",
+          "label": "Employment type",
+          "type": "text",
+          "value": "Full-time"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "c36ea050-9c84-3e98-863e-1bf8d1c332ad",
+          "uniqueIdentifier": "hours-per-week",
+          "label": "Working Hours/Hours per week",
+          "type": "text",
+          "value": "40 "
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "a2c1ae1e-7ecc-31bd-9515-1928a5a17368",
+          "uniqueIdentifier": "contract-type",
+          "label": "Contract type",
+          "type": "text",
+          "value": "Fixed-term"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "4888400e-89f4-3c79-8b11-012ac7215428",
+          "uniqueIdentifier": "start-date",
+          "label": "Contract start date",
+          "type": "dateOnly",
+          "value": "2025-08-26"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "0b0d03f9-613f-3175-812d-e5343c50aab2",
+          "uniqueIdentifier": "end-date",
+          "label": "Contract end date",
+          "type": "dateOnly",
+          "value": "2025-11-26"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "c3950686-6ffb-3a4a-9677-2304ea71bc6c",
+          "uniqueIdentifier": "work-from-home-selector",
+          "label": "Is the talent going to work from home?",
+          "type": "text",
+          "value": "Yes"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "43726060-8606-3432-926d-2ac495de2001",
+          "uniqueIdentifier": "eligible-reimbursements-selector",
+          "label": "Do you want to reimburse expenses?",
+          "type": "text",
+          "value": "Yes"
+        }
+      ],
+      "customComponents": [],
+      "summaryComponentHighlights": {}
+    },
+    {
+      "title": "Contract Clauses",
+      "stepId": "fe56baa9-780c-30d3-b3dc-23432fdc2ede",
+      "slug": "contract-clauses",
+      "components": [
+        {
+          "componentType": "single_value_component",
+          "id": "7ee69d25-dd41-3c24-bfb9-42113fca21ce",
+          "uniqueIdentifier": "paid-time-off",
+          "label": "Paid time off (working days) (PTO)",
+          "type": "text",
+          "value": "21 Days"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "85bfc1b0-13fe-361b-9de4-582627e68998",
+          "uniqueIdentifier": "probation-period-selector",
+          "label": "Shall the talent have a probationary period?",
+          "type": "text",
+          "value": "Yes"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "14702c14-52ed-3f86-8048-27a245c0b705",
+          "uniqueIdentifier": "probation-period",
+          "label": "Probation period",
+          "type": "text",
+          "value": "3 Months"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "43b65cbe-b624-3132-9228-65110de78a81",
+          "uniqueIdentifier": "termination-notice-period",
+          "label": "Termination Notice period",
+          "type": "text",
+          "value": "1 Months"
+        }
+      ],
+      "customComponents": [],
+      "summaryComponentHighlights": {}
+    },
+    {
+      "title": "Compensation Calculation",
+      "stepId": "8b7fed89-2e6d-3dd2-80e1-2b67b74b89a4",
+      "slug": "salary-calculator",
+      "components": [
+        {
+          "componentType": "single_value_component",
+          "id": "3427ebc4-8074-35ca-9083-f61089922b63",
+          "uniqueIdentifier": "esop-provided",
+          "label": "Do you intend to provide ESOP, VSOP or any other type of employee participation to your talent?",
+          "type": "text",
+          "value": "Yes"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "9529196c-92e5-3ec6-be1c-c5863c198196",
+          "uniqueIdentifier": "esop-provided-acknowledge",
+          "label": "I confirm that I have read the information document and accept the conditions included.",
+          "type": "text",
+          "value": "Yes"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "5fc37517-1b97-3de9-a054-7465d18085b6",
+          "uniqueIdentifier": "salary-gross-salary",
+          "label": "Base salary/month",
+          "type": "number",
+          "value": "4,000 EGP"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "c20a642f-5ef3-397b-80cb-7e1cc16109e3",
+          "uniqueIdentifier": "annual-bonus-selector",
+          "label": "Does the Talent receive a bonus?",
+          "type": "text",
+          "value": "No"
+        },
+        {
+          "componentType": "single_value_component",
+          "id": "8c939979-011e-3945-9e72-d38988d1cdcc",
+          "uniqueIdentifier": "variable-bonus-selector",
+          "label": "Does the talent receive any variable bonus?",
+          "type": "text",
+          "value": "No"
+        }
+      ],
+      "customComponents": [],
+      "summaryComponentHighlights": {}
+    },
+    {
+      "title": "Invite Employee",
+      "stepId": "7f29acdd-ac40-37f6-a39b-66f8ea30824f",
+      "slug": "invite-employee",
+      "components": [
+        {
+          "componentType": "single_value_component",
+          "id": "b08ff779-a9d1-390f-bef4-2e7cf5bd178e",
+          "uniqueIdentifier": "candidate-email",
+          "label": "Talent's email",
+          "type": "email",
+          "value": "test1108@test.com"
+        }
+      ],
+      "customComponents": [],
+      "summaryComponentHighlights": {}
+    }
+  ],
+  "salary": {
+    "local": {
+      "currency": "EGP",
+      "items": [
+        {
+          "title": "OTHER PAYMENTS",
+          "amount": 32185,
+          "items": [
+            {
+              "title": "Deposit",
+              "tip": "The deposit shown in this calculator is a mandatory amount held to cover any potential financial liabilities related to the talent. It is usually refunded at the end of the contract or during offboarding. The deposit amount is influenced by the talent's notice period and may change based on WorkMotion’s regular risk assessments. If a higher financial risk is identified, an extra deposit equal to one month's Total Cost of Employment (TCE) may be required.",
+              "amount": 32185
+            }
+          ]
+        },
+        {
+          "title": "MONTHLY PAYMENT",
+          "amount": 6719,
+          "items": [
+            {
+              "title": "Total Gross And Allowances",
+              "amount": 4000,
+              "items": [
+                {
+                  "title": "Gross Salary",
+                  "amount": 4000,
+                  "items": [
+                    {
+                      "title": "Gross Income",
+                      "amount": 4000
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Employer Contributions",
+              "amount": 2719,
+              "items": [
+                {
+                  "title": "Employer Social Contribution",
+                  "amount": 2719,
+                  "items": [
+                    {
+                      "title": "Employer Social Contribution (18.75%)",
+                      "amount": 2719
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "invoice": {
+      "currency": "GBP",
+      "items": [
+        {
+          "title": "OTHER PAYMENTS",
+          "amount": 500,
+          "items": [
+            {
+              "title": "Deposit",
+              "tip": "The deposit shown in this calculator is a mandatory amount held to cover any potential financial liabilities related to the talent. It is usually refunded at the end of the contract or during offboarding. The deposit amount is influenced by the talent's notice period and may change based on WorkMotion’s regular risk assessments. If a higher financial risk is identified, an extra deposit equal to one month's Total Cost of Employment (TCE) may be required.",
+              "amount": 500
+            }
+          ]
+        },
+        {
+          "title": "MONTHLY PAYMENT",
+          "amount": 104,
+          "items": [
+            {
+              "title": "Total Gross And Allowances",
+              "amount": 62,
+              "items": [
+                {
+                  "title": "Gross Salary",
+                  "amount": 62,
+                  "items": [
+                    {
+                      "title": "Gross Income",
+                      "amount": 62
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Employer Contributions",
+              "amount": 42,
+              "items": [
+                {
+                  "title": "Employer Social Contribution",
+                  "amount": 42,
+                  "items": [
+                    {
+                      "title": "Employer Social Contribution (18.75%)",
+                      "amount": 42
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "localToInvoiceConversionRate": {
+      "directRate": "0.015535",
+      "reverseRate": "64.370775"
+    }
+  },
+  "supportsCustomOffering": false,
+  "onboardingFlowType": "STANDARD",
+  "onboardingProductType": "WORKGLOBAL"
+}
